@@ -1,0 +1,39 @@
+─(kali㉿kali)-[~/logo_monitoring_task4]
+└─$ javac Main.java
+                                                                                                                                                                                                                                           
+┌──(kali㉿kali)-[~/logo_monitoring_task4]
+└─$ java Main      
+========================================
+   AUTHENTICATION LOG FAILURE MONITOR
+========================================
+
+Total Failed Login Attempts: 11
+
+========== IP ADDRESS ANALYSIS ==========
+192.168.1.30 | Attempts: 5 | Severity: HIGH
+192.168.1.40 | Attempts: 1 | Severity: LOW
+192.168.1.10 | Attempts: 3 | Severity: MEDIUM
+192.168.1.20 | Attempts: 2 | Severity: LOW
+
+========== USERNAME ANALYSIS ==========
+user1 | Attempts: 2
+test | Attempts: 5
+root | Attempts: 2
+admin | Attempts: 2
+
+========== IP + USERNAME ANALYSIS ==========
+192.168.1.10 -> admin | Attempts: 2
+192.168.1.40 -> root | Attempts: 1
+192.168.1.30 -> test | Attempts: 5
+192.168.1.20 -> user1 | Attempts: 2
+192.168.1.10 -> root | Attempts: 1
+
+========== OFF-HOURS ACTIVITY ==========
+WARNING: 192.168.1.40 | User: root | Time: 2026-12-07T23:45:12
+
+========== RAPID ATTEMPT DETECTION ==========
+HIGH ALERT: 192.168.1.30 -> test | 5 attempts within a 10-second window
+
+========================================
+          ANALYSIS COMPLETED
+========================================
